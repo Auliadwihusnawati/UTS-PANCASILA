@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri - Pancasila Berkarya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* === RESET DAN DASAR === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #f0f4f8 0%, #ffffff 100%);
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* === HEADER === */
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+    header h1 {
+      font-size: 36px;
+      font-weight: 700;
+      color: #1e40af;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+    header h1 span {
+      color: #dc2626;
+    }
+    header p {
+      font-size: 18px;
+      color: #555;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* === GRID GALERI === */
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      width: 90%;
+      max-width: 1100px;
+      margin: 40px auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: all 0.35s ease;
+      text-align: center;
+      cursor: pointer;
+      padding-bottom: 15px;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background: #f8fafc;
+      transition: 0.3s;
+    }
+
+    .card:hover img {
+      filter: brightness(0.9);
+    }
+
+    .card h3 {
+      margin-top: 15px;
+      font-size: 20px;
+      color: #1e3a8a;
+      font-weight: 600;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #555;
+      padding: 0 20px;
+      margin-top: 6px;
+      line-height: 1.5;
+    }
+
+    /* === TOMBOL === */
+    .btn {
+      display: inline-block;
+      background: #1d4ed8;
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      margin: 50px 0 30px;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #1e3a8a;
+    }
+
+    /* === FOOTER === */
+    footer {
+      background: #fef2f2;
+      width: 100%;
+      text-align: center;
+      padding: 20px 0;
+      color: #555;
+      font-size: 14px;
+      margin-top: auto;
+    }
+
+    /* === MODAL POPUP === */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 10;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(4px);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background: #fff;
+      border-radius: 20px;
+      padding: 25px;
+      max-width: 600px;
+      width: 90%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      animation: fadeIn 0.3s ease;
+    }
+
+    .modal-content img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .modal-content h2 {
+      color: #1e40af;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .modal-content p {
+      color: #555;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .close {
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+      color: #555;
+      cursor: pointer;
+    }
+    .close:hover {
+      color: #e11d48;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Galeri Kegiatan <span>Pancasila Berkarya</span> 📸</h1>
+    <p>Dokumentasi kegiatan komunitas penuh semangat kebangsaan, gotong royong, dan cinta tanah air yang menginspirasi.</p>
+  </header>
+
+  <div class="gallery-container">
+    <div class="card" onclick="openModal('ilus.png', 'Sosialisasi Nilai Pancasila', 'Kegiatan edukasi nilai-nilai Pancasila di sekolah-sekolah daerah Jawa Tengah untuk menanamkan semangat kebangsaan sejak dini.')">
+      <img src="ilus.png" alt="Sosialisasi Nilai Pancasila">
+      <h3>Sosialisasi Nilai Pancasila</h3>
+      <p>Kegiatan edukasi nilai-nilai Pancasila di sekolah-sekolah daerah Jawa Tengah.</p>
+    </div>
+
+    <div class="card" onclick="openModal('logoo.png', 'Pelatihan Gotong Royong', 'Pelatihan kerja sama dan kegiatan sosial masyarakat yang menumbuhkan rasa persatuan dan kepedulian sesama.')">
+      <img src="logoo.png" alt="Pelatihan Gotong Royong">
+      <h3>Pelatihan Gotong Royong</h3>
+      <p>Pelatihan kerja sama dan kegiatan sosial masyarakat untuk memperkuat solidaritas.</p>
+    </div>
+
+    <div class="card" onclick="openModal('ilus.png', 'Upacara Hari Lahir Pancasila', 'Upacara dan refleksi makna nilai-nilai luhur Pancasila sebagai dasar negara dan pedoman kehidupan berbangsa.')">
+      <img src="ilus.png" alt="Upacara Hari Lahir Pancasila">
+      <h3>Upacara Hari Lahir Pancasila</h3>
+      <p>Upacara dan refleksi makna nilai-nilai luhur Pancasila sebagai dasar negara.</p>
+    </div>
+  </div>
+
+  <a href="dashboard.html" class="btn">⬅ Kembali ke Dashboard</a>
+
+  <footer>
+    <p>© 2025 Komunitas Pancasila Berkarya. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="imageModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="modalImage" src="" alt="Detail Kegiatan">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <script>
+    function openModal(image, title, desc) {
+      document.getElementById('modalImage').src = image;
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalDesc').textContent = desc;
+      document.getElementById('imageModal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('imageModal').style.display = 'none';
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('imageModal');
+      if (event.target === modal) {
+        modal.style.display = 'none';
+      }
+    }
+  </script>
+
+</body>
+</html>

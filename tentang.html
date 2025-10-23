@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami | Pancasila Berkarya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fffafa;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #dc2626, #ef4444);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    header h1 span {
+      color: #ffeb3b;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+      color: #ffe4e6;
+    }
+
+    /* MAIN SECTION */
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+      padding: 60px 30px;
+      max-width: 1300px;
+      margin: 0 auto;
+      flex-wrap: nowrap;
+    }
+
+    .section {
+      flex: 1;
+      background: #fff;
+      border-radius: 14px;
+      padding: 25px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      border-top: 4px solid #dc2626;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-6px);
+    }
+
+    .section h2 {
+      color: #b91c1c;
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .section p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #444;
+      text-align: justify;
+    }
+
+    /* GAMBAR */
+    .illustration img {
+      width: 250px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      transition: transform 0.4s ease;
+    }
+
+    .illustration img:hover {
+      transform: scale(1.05);
+    }
+
+    /* NILAI UTAMA */
+    .values ul {
+      list-style: none;
+      padding-top: 10px;
+    }
+
+    .values li {
+      padding: 6px 0;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      text-align: left;
+    }
+
+    .values li::before {
+      content: "❤️";
+      margin-right: 8px;
+      font-size: 0.9rem;
+    }
+
+    /* BUTTON */
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #dc2626, #ef4444);
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(220,38,38,0.25);
+      transition: all 0.3s ease;
+      margin: 50px auto;
+      display: block;
+      width: fit-content;
+    }
+
+    .btn:hover {
+      background: #b91c1c;
+      transform: scale(1.05);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #fee2e2;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 13px;
+      color: #444;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1100px) {
+      main {
+        flex-wrap: wrap;
+        padding: 40px 20px;
+      }
+
+      .section {
+        flex: 1 1 100%;
+      }
+
+      .illustration img {
+        width: 60%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Tentang <span>Pancasila Berkarya</span></h1>
+    <p>Komunitas generasi muda Indonesia yang berkomitmen menghidupkan semangat nilai-nilai Pancasila melalui karya dan gotong royong.</p>
+  </header>
+
+  <main>
+    <div class="section illustration">
+      <img src="ilus.png" alt="Ilustrasi Pancasila Berkarya">
+    </div>
+
+    <div class="section visi">
+      <h2>Visi Kami</h2>
+      <p>Menjadi komunitas nasional yang berperan aktif dalam membentuk karakter generasi muda Indonesia yang berlandaskan nilai-nilai Pancasila dan siap berkarya untuk bangsa.</p>
+    </div>
+
+    <div class="section misi">
+      <h2>Misi Kami</h2>
+      <p>
+        🇮🇩 Mengedukasi nilai-nilai Pancasila melalui kegiatan kreatif dan inspiratif.<br><br>
+        🤝 Mendorong partisipasi masyarakat dalam kegiatan sosial dan kolaborasi.<br><br>
+        ❤️ Menanamkan semangat gotong royong dan nasionalisme di setiap kegiatan.
+      </p>
+    </div>
+
+    <div class="section values">
+      <h2>Nilai Utama Kami</h2>
+      <ul>
+        <li>Gotong royong sebagai kekuatan bersama</li>
+        <li>Integritas dan tanggung jawab sosial</li>
+        <li>Kreativitas untuk kemajuan bangsa</li>
+        <li>Cinta tanah air dan semangat persatuan</li>
+      </ul>
+    </div>
+  </main>
+
+  <a href="dashboard.html" class="btn">⬅ Kembali ke Dashboard</a>
+
+  <footer>
+    © 2025 Komunitas Pancasila Berkarya. Semua Hak Dilindungi.
+  </footer>
+
+</body>
+</html>
